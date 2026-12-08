@@ -1,0 +1,22 @@
+{
+ "repo": "dahahe1/pixel-gun-3d",
+ "home": "eab8416086a65d5414aa68d5a8d42c2363146706",
+ "entry": "https://cdn.jsdelivr.net/gh/dahahe1/pixel-gun-3d@eab8416086a65d5414aa68d5a8d42c2363146706/index.html",
+ "shards": {
+  "s00": "eab8416086a65d5414aa68d5a8d42c2363146706",
+  "s01": "3f7849b1c4d7bd69b2b69d84fc741a562cdeb9aa",
+  "s02": "04f0082aed7307dad0168c4e01f52a6934f3a3c9",
+  "s03": "81b5d00f3ab27d56b2045fd377506977312b5cec",
+  "s04": "42cd85b8a113ad976dc4a944e66ffc4f65d5dce7",
+  "s05": "e73c7bcade8ab01571fd5314f80a6729d6dff508",
+  "s06": "10d82beb899caf0535f01f755611f91ac6b8d25e",
+  "s07": "5463fb20a69054497f631cb353797e9dcde26da5",
+  "s08": "8502f6f9fa01e8e149f5548ce01b7a5a387517cb",
+  "s09": "7d999aff82b52fcdc0c0ed596e3c3285c68a0414",
+  "s10": "af4cdfa3a17ec63c55ab1b07d26f8913a47c7f1e",
+  "s11": "4896f011f450c1579ba7b7decc9b2eeec41b3980",
+  "s12": "3fd644b823e960e8a1c0007ac89d38154d12ef44"
+ },
+ "bytes": 485010634,
+ "plan": "63e5c900a032d6c4bdab6adfe01767dcf52aa51f5edf9acd6ef014121b392df4"
+}
