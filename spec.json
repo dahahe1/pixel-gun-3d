@@ -1,0 +1,7 @@
+{
+  "repo": "dahahe1/pixel-gun-3d",
+  "tagPrefix": "s",
+  "sources": [ { "github": "AlexBoops/Pixel-Gun-3D-Port", "ref": "994d0448bdac6989d207505db2d37ad8982cf916", "exclude": ["^[.]cfignore$"] } ],
+  "pages": ["index.html"],
+  "home": ["^Build/WebGL[.]loader[.]js$"]
+}
